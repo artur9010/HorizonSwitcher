@@ -1,6 +1,6 @@
 id = "horizon_switcher"
 name = "Horizon Switcher"
-version = "0.2.8"
+version = "0.2.9"
 description = "Offline accounts beside your Microsoft account: the Account button on the title and multiplayer screens."
 authors = ["Artur Motyka"]
 homepage = "https://github.com/artur9010/HorizonSwitcher"
@@ -13,11 +13,11 @@ api = "0.2"
 side = "client"
 capabilities = ["registries"]
 
-# Horizon Nightly 2026-12-23 (tag nightly-source/2026-12-23-fe2aeab). `mixins` is the
+# Horizon Nightly 2026-12-24 (tag nightly-source/2026-12-24-ee172b7). `mixins` is the
 # horizon-mixins revision that Horizon's own build pins (sdk.json). tools/bump_horizon.py moves both.
 [native]
 game = "26.3"
-horizon = "fe2aeab55844548807f4d4569ef6d4eae54906b1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 # The state, the overlay and the account file, beside the game's own module; the helpers below
